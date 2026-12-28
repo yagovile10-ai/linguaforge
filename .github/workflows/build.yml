@@ -1,5 +1,7 @@
 name: build
 on: [push, workflow_dispatch]
+permissions:
+  contents: write
 jobs:
   jar:
     runs-on: ubuntu-latest
@@ -17,3 +19,9 @@ jobs:
         with:
           name: linguaforge-jar
           path: build/libs/*.jar
+      - name: publicar o jar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view v0.1.0 >/dev/null 2>&1 || gh release create v0.1.0 --title "LinguaForge 0.1.0" --notes "Ainda nao testado no jogo."
+          gh release upload v0.1.0 build/libs/*.jar --clobber

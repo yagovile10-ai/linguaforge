@@ -1,5 +1,8 @@
 # LinguaForge 0.1.0 (Forge 1.16.5)
 
+## Instalar no Windows
+Baixe e abra `instalar.bat`.
+
 ## Compilar
 Requer JDK 8, internet e Gradle 7.x. Na pasta do projeto: `gradle build`.
 O .jar sai em `build/libs`. Copie para a pasta `mods`.
