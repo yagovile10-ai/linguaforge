@@ -23,4 +23,4 @@ Opções: `config/linguaforge/linguaforge.properties` (chaves `url` e `target`).
 ## Limites conhecidos
 - Telas que usam `I18n` diretamente continuam em inglês.
 - Outros textos fixos no código exigiriam Mixins (não incluídos).
-- A parte que usa Forge/Minecraft ainda não foi compilada nem testada no jogo.
+- O mod compila no GitHub Actions, mas ainda não foi testado no jogo.
